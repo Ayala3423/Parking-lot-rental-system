@@ -1,0 +1,37 @@
+{
+  "title": "Frequently Asked Questions",
+  "items": [
+    {
+      "q": "How much does parking cost?",
+      "a": "Prices range between 10–20 ₪ per hour on average, depending on the parking owner, location, type of parking, and time of day. In central areas, prices may be higher, while in less popular areas, they may be lower."
+    },
+    {
+      "q": "How can I pay for the parking?",
+      "a": "You can pay securely through the website or app using a credit card or PayPal – whichever is convenient for you."
+    },
+    {
+      "q": "How can I find parking near my destination?",
+      "a": "Our system uses artificial intelligence to suggest available parking spots based on the information you enter. You'll be shown a list of options ranked by distance and availability so you can choose the best one for you."
+    },
+    {
+      "q": "I have a question about the parking. Can I contact the owner?",
+      "a": "Absolutely. You can message the parking owner through the dedicated chat in the website or app, or contact our support team if needed."
+    },
+    {
+      "q": "Can I reserve a parking spot in advance?",
+      "a": "Yes! You can reserve a spot in advance via the website or app. Just select the date, time of arrival, and duration, and confirm your booking details. You'll receive confirmation and instructions. You can modify or cancel the reservation up to 24 hours before arrival, according to our cancellation policy."
+    },
+    {
+      "q": "How do I find the parking spot after booking?",
+      "a": "The system will guide you to the parking spot easily via Google Maps."
+    },
+    {
+      "q": "Can I extend my parking time after I’ve already started?",
+      "a": "Yes. You can extend your parking duration through the app, as long as the spot is still available and hasn’t been reserved by another user."
+    },
+    {
+      "q": "Didn’t find the answer you were looking for?",
+      "a": "We're here to help! You can reach us by phone, through the chat on our website, or via email. We're happy to assist with any questions."
+    }
+  ]
+}

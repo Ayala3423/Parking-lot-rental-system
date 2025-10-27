@@ -1,0 +1,82 @@
+.login-form {
+  max-width: 420px;
+  margin: 60px auto;
+  padding: 35px 30px;
+  border-radius: 16px;
+  background-color: #fdfdfd;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  animation: fadeIn 0.5s ease-in-out;
+  transition: box-shadow 0.3s ease;
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #264653;
+  animation: slideDown 0.5s ease-out;
+}
+
+.form-group {
+  margin-bottom: 18px;
+  animation: fadeInUp 0.4s ease-in-out;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #264653;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #f4a261;
+  box-shadow: 0 0 0 3px rgba(244, 162, 97, 0.25);
+  outline: none;
+}
+
+.login-button {
+  width: 100%;
+  padding: 14px;
+  background-color: #eacb66;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.login-button:hover {
+  background-color: #e68b4f;
+  transform: scale(1.02);
+}
+
+/* אנימציות */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}

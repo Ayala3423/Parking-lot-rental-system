@@ -1,0 +1,239 @@
+/* --- Footer Basic Styles --- */
+.footer {
+        margin-top: 3vh;
+    background-color: #333; /* Dark background for the footer */
+    color: #f4f4f4; /* Light text color */
+    padding: 40px 20px; /* Internal padding */
+    font-size: 0.9rem;
+    text-align: center; /* Default text alignment to center */
+}
+
+.footer-container {
+    max-width: 1200px; /* Max width to prevent overstretching */
+    margin: 0 auto; /* Centered on the page */
+    display: flex;
+    flex-direction: column; /* Column layout for top and bottom sections */
+    gap: 30px; /* Space between main sections */
+}
+
+/* --- Footer Top Section --- */
+.footer-top-section {
+    display: flex;
+    justify-content: space-between; /* Distribute elements to ends */
+    align-items: center; /* Vertical alignment */
+    flex-wrap: wrap; /* Wrap to next line on small screens */
+    gap: 20px; /* Space between elements */
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-logo {
+    height: 60px; /* Footer logo size */
+    width: auto;
+}
+
+.footer-tagline {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin: 0;
+}
+
+.footer-cta-buttons {
+    display: flex;
+    gap: 15px; /* Space between call-to-action buttons */
+    flex-wrap: wrap; /* Wrap to lines if no space */
+    justify-content: center; /* Center buttons on small screens */
+}
+
+.footer-button {
+    background-color: #007bff; /* Primary Blue */
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    white-space: nowrap; /* Prevents button text from breaking */
+}
+
+.footer-button:hover {
+    background-color: #0056b3; /* Darker Blue on hover */
+}
+
+.footer-button.primary {
+    background-color: #FD7E14; /* Orange for primary button */
+}
+
+.footer-button.primary:hover {
+    background-color: #E06A00; /* Darker Orange on hover */
+}
+
+/* --- Divider --- */
+.footer-divider {
+    border-top: 1px solid rgba(255, 255, 255, 0.2); /* Thin light gray line */
+    width: 100%;
+    margin: 20px 0; /* Space above and below the line */
+}
+
+/* --- Footer Bottom Section (Links and Social) --- */
+.footer-bottom-section {
+    display: flex;
+    justify-content: space-around; /* Distribute elements evenly */
+    flex-wrap: wrap; /* Wrap to next line on small screens */
+    gap: 30px; /* Space between link groups */
+    text-align: left; /* Text alignment to left within each group */
+}
+
+.footer-links-group {
+    flex: 1; /* Each link group takes equal space */
+    min-width: 150px; /* Minimum width for each group */
+}
+
+.footer-links-group h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #FFC107; /* Yellow accent for headings */
+    font-size: 1.1em;
+}
+
+.footer-links-group ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links-group li {
+    margin-bottom: 8px;
+}
+
+.footer-links-group a {
+    color: #f4f4f4;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links-group a:hover {
+    color: #007bff; /* Blue on link hover */
+}
+
+.footer-social-newsletter {
+    flex: 1.5; /* Takes more space than a regular link group */
+    min-width: 200px; /* Minimum width */
+}
+
+.footer-social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    justify-content: flex-start; /* Align icons to the left */
+}
+
+.footer-social-icons img {
+    width: 30px; /* Social media icon size */
+    height: 30px;
+    transition: transform 0.2s ease;
+}
+
+.footer-social-icons img:hover {
+    transform: scale(1.1);
+}
+
+.newsletter-signup h4 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #FFC107; /* Yellow accent for newsletter heading */
+}
+
+.newsletter-signup form {
+    display: flex;
+    flex-wrap: wrap; /* Allows input field and button to wrap */
+    gap: 10px;
+}
+
+.newsletter-signup input[type="email"] {
+    flex: 1; /* Takes most of the space */
+    padding: 10px;
+    border: 1px solid #555;
+    background-color: #444;
+    color: #f4f4f4;
+    border-radius: 5px;
+    min-width: 180px; /* Minimum width for email field */
+}
+
+.newsletter-signup button {
+    padding: 10px 20px;
+    background-color: #007bff; /* Blue for newsletter button */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.newsletter-signup button:hover {
+    background-color: #0056b3; /* Darker Blue on hover */
+}
+
+/* --- Copyright Section --- */
+.footer-copyright {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-text {
+    margin: 0;
+    color: #bbb; /* Light gray color for copyright text */
+}
+
+/* --- Responsive adjustments --- */
+@media (max-width: 768px) {
+    .footer-top-section {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .footer-brand {
+        flex-direction: column;
+        text-align: center;
+        gap: 5px;
+    }
+
+    .footer-cta-buttons {
+        width: 100%; /* Takes full width on small screens */
+        justify-content: center; /* Centers buttons */
+    }
+
+    .footer-bottom-section {
+        flex-direction: column; /* Columns on small screens */
+        align-items: center; /* Centers headings and lists */
+        text-align: center; /* Centers text */
+    }
+
+    .footer-links-group,
+    .footer-social-newsletter {
+        width: 100%;
+        max-width: 300px; /* Limits width to prevent being too wide on mobile */
+    }
+
+    .footer-social-icons {
+        justify-content: center; /* Centers icons on mobile */
+    }
+
+    .newsletter-signup form {
+        flex-direction: column; /* Field and button in columns */
+        align-items: center;
+    }
+
+    .newsletter-signup input[type="email"],
+    .newsletter-signup button {
+        width: 90%; /* Almost full width */
+        max-width: 250px;
+    }
+}

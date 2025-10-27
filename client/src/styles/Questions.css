@@ -1,0 +1,102 @@
+/* Questions.css */
+
+/* מיכל ראשי */
+.faq-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* כותרת ראשית */
+.faq-container h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1e90ff;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  border-bottom: 2px solid #1e90ff;
+  padding-bottom: 0.5rem;
+}
+
+/* אקורדיון פריט */
+.radix-accordion-item {
+  background: #f9f9f9;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+/* כותרת של השאלה */
+.radix-accordion-trigger {
+  width: 100%;
+  background: none;
+  border: none;
+  text-align: inherit;
+  font-size: 1.125rem;
+  font-weight: 600;
+  padding: 1rem;
+  cursor: pointer;
+  color: #2c3e50;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.2s ease;
+}
+
+.radix-accordion-trigger:hover {
+  background-color: #eef6ff;
+}
+
+/* התשובה */
+.radix-accordion-content {
+  padding: 0.75rem 1rem 1rem;
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+  background-color: #ffffff;
+  border-top: 1px solid #ddd;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* אנימציה עדינה לפתיחה */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RTL תמיכה */
+[dir="rtl"] .faq-container {
+  direction: rtl;
+  text-align: right;
+}
+
+[dir="ltr"] .faq-container {
+  direction: ltr;
+  text-align: left;
+}
+
+/* רספונסיביות */
+@media (max-width: 640px) {
+  .faq-container {
+    padding: 1rem;
+  }
+
+  .faq-container h2 {
+    font-size: 1.5rem;
+  }
+
+  .radix-accordion-trigger {
+    font-size: 1rem;
+  }
+}

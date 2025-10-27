@@ -1,0 +1,166 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f7f9fc;
+  color: #333;
+}
+
+/* --- HEADER STRUCTURE --- */
+.header {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.mainLayout {
+  display: flex;
+  align-items: center;
+  /* יישור אנכי של כל התוכן במרכז */
+  justify-content: space-between;
+  /* מרווח שווה בין 3 החלקים */
+  background: linear-gradient(90deg, #343536, #7e858a);
+  padding: 14px 32px;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%; /* ודא שהוא תופס את כל הרוחב */
+  box-sizing: border-box; /* ודא שה-padding לא גורם לגלישה */
+}
+
+/* קבוצת האלמנטים בצד שמאל */
+.header-left-section {
+  display: flex;
+  align-items: center;
+  gap: 24px; /* רווח בין הלוגו לכפתורים השמאליים */
+}
+
+/* קבוצת האלמנטים במרכז (תמונה ושם) */
+.header-center-section {
+  display: flex; /* כדי למרכז את התמונה והשם יחד */
+  align-items: center;
+  justify-content: center; /* כדי למרכז את התוכן בתוך הסקשן */
+  flex-grow: 1; /* יאפשר לו לתפוס כמה שיותר מקום פנוי */
+  /* Remove margin-right from nav-bar if it's not needed anymore, as this section takes over. */
+  /* נגדיר margin-left ו-margin-right ל-auto כדי למרכז את האלמנט */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* קבוצת האלמנטים בצד ימין */
+.header-right-section {
+  display: flex;
+  align-items: center;
+  gap: 24px; /* רווח בין כפתורי ימין ומתג השפה */
+}
+
+
+/* --- PROFILE DISPLAY --- */
+.profile-display {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-image {
+  width: 5vh;
+  height: 5vh;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.header-username {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+/* --- BUTTONS & LINKS --- */
+.logoButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0; /* ודא שאין ריפוד מיותר על הכפתור עצמו */
+}
+
+.logoButton:hover {
+  background: none;
+  border: none;
+}
+
+.logoImage {
+  margin-top: -0.8vh;
+  height: 5vh;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.logoImage:hover {
+  transform: scale(1.05);
+}
+
+.header-link {
+  background: none;
+  color: white;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  padding: 6px 10px;
+  margin-right: 5vh;
+}
+
+.header-link:hover:not(:disabled) {
+  opacity: 0.7;
+  text-decoration: underline;
+}
+
+.header-link:disabled {
+  opacity: 1;
+  font-weight: bold;
+  cursor: default;
+  text-decoration: none;
+}
+
+/* --- LANGUAGE SWITCHER (style already in JS, but good to keep specific classes for general styling) --- */
+/* (ה-LanguageSwitcher מעוצב כבר ב-inline styles, אך ניתן להוסיף כאן סטיילים נוספים אם רוצים) */
+
+
+/* --- CONTENT --- */
+.content {
+  padding: 24px;
+  flex: 1;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  .mainLayout {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 15px; /* התאם ריפוד למסכים קטנים יותר */
+  }
+
+  .header-left-section,
+  .header-center-section,
+  .header-right-section {
+    width: 100%; /* תפוס את כל הרוחב במסכים קטנים */
+    justify-content: flex-start; /* יישר לשמאל */
+    margin: 0; /* בטל מרווחים אוטומטיים */
+  }
+
+  .nav-bar { /* אם עדיין משתמשים בו לקיבוץ כללי */
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .header-link {
+    width: 100%;
+    text-align: left;
+  }
+}

@@ -1,0 +1,134 @@
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-toggle.floating {
+  position: fixed;
+  top: 1.7vh;
+  right: 20px;
+  z-index: 1600;
+  background: white;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: 220px;
+  background-color: rgba(240, 240, 240, 0.95);
+  box-shadow: -2px 0 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 1500;
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+}
+
+.sidebar.sidebar-open {
+  transform: translateX(0);
+}
+
+.menu-toggle {
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: #333;
+  cursor: pointer;
+  align-self: flex-start;
+  margin-bottom: 20px;
+  transition: transform 0.2s ease;
+}
+
+.menu-toggle:hover {
+  transform: scale(1.1);
+}
+
+.sidebar button {
+  width: 100%;
+    background: none;
+    color: #333;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    padding: 10px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: left;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sidebar button:hover {
+  background-color: #e0e7ff;
+  box-shadow: 0 0 8px rgba(99, 102, 241, 0.4);
+}
+
+.notification-badge {
+  background-color: #ef4444;
+  color: white;
+  border-radius: 9999px;
+  padding: 3px 8px;
+  font-size: 12px;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+.menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(4px);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 1400;
+  transition: opacity 0.3s ease;
+}
+
+.menu-overlay.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.content.shifted {
+  margin-right: 220px;
+  filter: brightness(0.95);
+  transition: margin-right 0.3s ease, filter 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    top: 0;
+    right: 0;
+    box-shadow: none;
+    transform: translateY(-100%);
+  }
+
+  .sidebar.sidebar-open {
+    transform: translateY(0);
+  }
+
+  .menu-overlay {
+    display: none;
+  }
+
+  .content.shifted {
+    margin-right: 0;
+    filter: none;
+  }
+}

@@ -1,0 +1,246 @@
+/* ======= GENERAL PAGE STYLING ======= */
+.parking-page {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background: linear-gradient(to bottom right, #f8f9fc, #e9ecef);
+  padding: 20px;
+  animation: fadeIn 0.6s ease;
+}
+
+#just{
+    width: 320px;
+}
+
+/* ======= HEADER ======= */
+.parking-header {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  overflow: hidden;
+  margin-bottom: 30px;
+  animation: slideIn 0.5s ease;
+}
+
+.parking-image {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.parking-title-section {
+  flex: 1;
+  padding: 20px;
+}
+
+.parking-title {
+  font-size: 1.8rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.rating-section {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.rating-number {
+  margin-left: 10px;
+  font-weight: bold;
+  color: #34495e;
+}
+
+/* ======= ACTION BUTTONS ======= */
+.action-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.circle-button {
+  background: linear-gradient(45deg, #3498db, #2980b9);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.circle-button:hover {
+  background: linear-gradient(45deg, #2980b9, #1c6690);
+  transform: scale(1.1);
+}
+
+/* ======= INFO BOX ======= */
+.parking-info-box {
+  background: white;
+  padding: 15px 20px 20px 20px;
+  border-radius: 12px;
+  margin-top: 10px; /* הפחתת המרווח למעלה */
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+.parking-description {
+  margin-top: 8px;
+  font-size: 1.2rem;
+  color: #555;
+  line-height: 1.4;
+}
+
+
+/* ======= TIMESLOTS ======= */
+.add-timeslot-section {
+  margin-top: 20px;
+}
+
+.add-timeslot-button {
+  background: linear-gradient(45deg, #e67e22, #d35400);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-timeslot-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(230, 126, 34, 0.4);
+}
+
+.add-timeslot-form button {
+  margin: 10px 10px 0 0;
+}
+
+/* ======= REVIEWS ======= */
+.parking-reviews {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 30px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+.review-card {
+  background: #fdfdfd;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.review-rating {
+  font-weight: bold;
+}
+
+.review-description {
+  font-style: italic;
+}
+
+/* ======= REVIEW FORM ======= */
+.review-form-wrapper {
+  margin-top: 30px;
+}
+
+.add-review-button {
+  background: #3498db;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-review-button:hover {
+  background: #2980b9;
+}
+
+.review-form {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.rating-stars {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.review-textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+  margin-bottom: 10px;
+}
+
+.submit-review-button {
+  background: #2ecc71;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.submit-review-button:hover {
+  background: #27ae60;
+}
+
+/* ======= BOOKING BUTTON ======= */
+.booking-button {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: linear-gradient(45deg, #f39c12, #d35400);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  padding: 18px;
+  font-size: 1.2rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 999;
+}
+
+.booking-button:hover {
+  transform: scale(1.1);
+  background: linear-gradient(45deg, #d35400, #c0392b);
+}
+
+/* ======= ANIMATIONS ======= */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}

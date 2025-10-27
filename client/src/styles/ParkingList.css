@@ -1,0 +1,159 @@
+.parking-section {
+    /* background-color: white; */
+    padding: 60px 40px;
+    min-height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+    color: #333;
+         /* backdrop-filter: blur(6px); */
+    /* background-color: rgba(240, 233, 233, 0.05); */
+    font-family: 'Arial', sans-serif;
+}
+
+.parking-list-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.parking-list {
+  list-style: none;
+  padding: 0;
+  /* margin: 5px auto; */
+  left: 20px;
+  /* margin-left: 200px; */
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px 350px; /* row-gap 30px, column-gap 40px */
+}
+
+.parking-item {
+  display: flex;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+  user-select: none;
+  height: 200px;
+  width: 600px;
+}
+
+.parking-item:hover,
+.parking-item:focus {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+  outline: none;
+  background: #fff;
+}
+
+.parking-image {
+  width: 140px;
+  height: 140px; /* גובה קבוע */
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+  flex-shrink: 0;
+}
+
+.parking-info {
+  padding: 15px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+.parking-address {
+  font-weight: 700;
+  font-size: 18px;
+  color: #222;
+  margin-bottom: 6px;
+}
+
+.parking-description {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.3;
+  margin-bottom: 10px;
+}
+
+.parking-price,
+.parking-spots {
+  font-size: 13px;
+  color: #777;
+  margin-top: 2px;
+}
+
+/* 🔍 תוספת לסינון פיצ'רים */
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.filter-buttons button {
+  padding: 8px 16px;
+  background-color: #e0e0e0;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.filter-buttons button:hover {
+  background-color: #ccc;
+}
+
+.filter-buttons .active {
+  background-color: #4caf50;
+  color: white;
+}
+
+.parking-features {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.feature-tag {
+  background-color: #2196f3;
+  color: white;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 10px;
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+    .parking-section {
+        padding: 40px 20px;
+    }
+
+    .parking-list-title {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .parking-item {
+        padding: 16px 20px;
+    }
+
+    .parking-address {
+        font-size: 16px;
+    }
+
+    .parking-description {
+        font-size: 13px;
+    }
+}

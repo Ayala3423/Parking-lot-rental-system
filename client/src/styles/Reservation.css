@@ -1,0 +1,41 @@
+.slot-preview {
+  background: #e0f7fa;
+  border-left: 5px solid #00acc1;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  border-radius: 12px;
+  font-weight: 500;
+  color: #006064;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.slot-preview:hover {
+  background: #b2ebf2;
+  transform: translateY(-2px);
+}
+
+.alternative-slot {
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  background: #f5f5f5;
+  border: 2px solid transparent;
+  border-left: 6px solid #42a5f5;
+  border-radius: 10px;
+  color: #1e3a5f;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.alternative-slot:hover {
+  background-color: #e3f2fd;
+  border-color: #2196f3;
+  transform: translateY(-2px);
+}
+
+.selected-slot {
+  background-color: #bbdefb;
+  border-color: #1976d2;
+}

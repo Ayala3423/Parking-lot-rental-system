@@ -1,0 +1,77 @@
+/* About.css */
+
+.main-text {
+  max-width: 720px;
+  margin: 2rem auto;
+  padding: 1.5rem 2rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+  line-height: 1.65;
+  font-size: 1.125rem; /* קצת גדול לקריאה נוחה */
+  user-select: text;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.main-text h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  color: #1a73e8; /* צבע כחול מקצועי */
+  text-align: center;
+}
+
+.main-text p {
+  white-space: pre-line; /* לשמור על שורות ושבירות שורה */
+  margin-bottom: 1rem;
+}
+
+.main-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* רשימות נקודות (🔹) יראו טוב יותר עם ריווח מותאם */
+.main-text p {
+  word-break: break-word;
+}
+
+/* עבור טקסט בעברית - יישור לימין, כיוון rtl */
+[dir="rtl"] .main-text {
+  text-align: right;
+  direction: rtl;
+}
+
+/* עבור טקסט באנגלית - יישור לשמאל, כיוון ltr */
+[dir="ltr"] .main-text {
+  text-align: left;
+  direction: ltr;
+}
+
+/* הוספת קצת מרווח בין פסקאות ונקודות */
+.main-text p + p {
+  margin-top: 1rem;
+}
+
+/* אפשר להוסיף קצת הדגשה לאייקונים (🔹) עם פונט מיוחד */
+.main-text p {
+  font-feature-settings: "liga" 1;
+}
+
+/* צבעים להדגשה בתוך הטקסט (אם תרצה להוסיף בעתיד) */
+.main-text strong {
+  color: #1a73e8;
+}
+
+/* מדיה רספונסיבית */
+@media (max-width: 768px) {
+  .main-text {
+    padding: 1rem 1.25rem;
+    font-size: 1rem;
+  }
+
+  .main-text h1 {
+    font-size: 2rem;
+  }
+}
